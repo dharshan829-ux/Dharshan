@@ -1,0 +1,171 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Harvester Co. — Modern Agricultural Harvesters</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#94a3b8;
+      --accent:#06b6d4;
+      --glass: rgba(255,255,255,0.04);
+      --radius:16px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#071025 0%,#07182a 60%);color:#e6eef6;min-height:100vh}
+    .container{max-width:1100px;margin:40px auto;padding:24px}header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:grid;place-items:center;font-weight:800;color:#021024}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+nav a.cta{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:8px 12px;border-radius:10px;color:var(--accent)}
+
+.hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:28px;background:linear-gradient(90deg,rgba(255,255,255,0.02),transparent);border-radius:var(--radius);box-shadow:0 6px 30px rgba(2,6,23,0.6)}
+.hero h1{font-size:34px;margin:0 0 10px 0}
+.hero p{color:var(--muted);line-height:1.5}
+.btn{display:inline-block;padding:12px 18px;border-radius:12px;background:linear-gradient(90deg,var(--accent),#7c3aed);color:#021024;font-weight:700;text-decoration:none;margin-top:12px}
+
+.specs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.spec{background:var(--glass);padding:12px;border-radius:12px;text-align:center}
+.spec h3{margin:6px 0 0 0}
+
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.card{background:var(--card);padding:18px;border-radius:14px;box-shadow:inset 0 1px 0 rgba(255,255,255,0.02)}
+.card h4{margin:0 0 8px 0}
+.card p{color:var(--muted);font-size:14px}
+
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.gallery img{width:100%;height:160px;object-fit:cover;border-radius:10px}
+
+footer{margin-top:32px;padding-top:18px;border-top:1px solid rgba(255,255,255,0.03);display:flex;justify-content:space-between;align-items:center}
+.small{color:var(--muted);font-size:13px}
+
+/* Responsive */
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr;}
+  .specs{grid-template-columns:repeat(2,1fr)}
+  .features{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:560px){
+  .specs{grid-template-columns:1fr}
+  .features{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr}
+  header{flex-direction:column;align-items:flex-start;gap:12px}
+  .brand .logo{width:48px;height:48px}
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">H</div>
+        <div>
+          <div style="font-weight:800">Harvester Co.</div>
+          <div style="font-size:13px;color:var(--muted)">Precision agricultural machinery</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact" class="cta">Contact Sales</a>
+      </nav>
+    </header><section class="hero">
+  <div>
+    <h1>Efficient — Durable — Smart</h1>
+    <p>Our next-generation harvesters combine robust mechanical engineering with intelligent sensors to maximise yield and reduce losses. Built for smallholders and commercial farms alike.</p>
+    <a class="btn" href="#contact">Request a demo</a>
+
+    <div class="specs" aria-hidden="false">
+      <div class="spec"><div style="font-size:18px;font-weight:700">5.2 m</div><h3>Cutting width</h3></div>
+      <div class="spec"><div style="font-size:18px;font-weight:700">420 hp</div><h3>Peak power</h3></div>
+      <div class="spec"><div style="font-size:18px;font-weight:700">12 t</div><h3>Capacity</h3></div>
+    </div>
+  </div>
+
+  <aside>
+    <div class="card" style="padding:20px;text-align:center">
+      <h4>Smart Harvest Assistant</h4>
+      <p class="small">Real-time yield mapping, automated header control, and easy telematics integration for remote monitoring.</p>
+      <div style="margin-top:14px">
+        <div style="background:linear-gradient(90deg,#07263a,#063b44);padding:14px;border-radius:10px"> 
+          <strong>Connected</strong>
+          <div style="font-size:13px;color:var(--muted);">Wi‑Fi • 4G LTE • CAN bus</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <h4>Why choose us?</h4>
+      <ul style="color:var(--muted);padding-left:18px;margin:8px 0 0 0">
+        <li>Field-tested reliability</li>
+        <li>Lower fuel consumption</li>
+        <li>World-class after-sales support</li>
+      </ul>
+    </div>
+  </aside>
+</section>
+
+<section id="features" class="features">
+  <div class="card">
+    <h4>High-performance Engine</h4>
+    <p>Efficient diesel engine tuned for continuous heavy-duty operation and real-world fuel economy.</p>
+  </div>
+  <div class="card">
+    <h4>Modular Headers</h4>
+    <p>Quick-change headers designed for different crops — wheat, corn, soy — for minimal downtime.</p>
+  </div>
+  <div class="card">
+    <h4>Operator Comfort</h4>
+    <p>Ergonomic cabin with climate control, low-vibration suspension and a 10" touchscreen console.</p>
+  </div>
+</section>
+
+<section id="gallery" class="gallery" aria-label="Gallery">
+  <img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=abcdef" alt="Harvester in field">
+  <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=abcdef" alt="Closeup of header">
+  <img src="https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=abcdef" alt="Control cabin">
+</section>
+
+<section id="contact" style="margin-top:22px;">
+  <div class="card" style="display:flex;gap:18px;flex-direction:column">
+    <h3>Contact sales</h3>
+    <p class="small">Tell us about your farm and requirements. We'll recommend a model and provide pricing and delivery options.</p>
+    <form id="contactForm" onsubmit="return handleSubmit(event)" style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+      <input name="name" placeholder="Your name" required style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+      <input name="email" type="email" placeholder="Email" required style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+      <input name="phone" placeholder="Phone (optional)" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+      <select name="interest" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+        <option>Request demo</option>
+        <option>Pricing</option>
+        <option>After-sales support</option>
+      </select>
+      <textarea name="message" placeholder="Tell us more (optional)" style="grid-column:1/3;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit"></textarea>
+      <button class="btn" type="submit" style="grid-column:1/3;justify-self:start">Send</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="small">© Harvester Co. 2025 • Built with care</div>
+  <div class="small">Made in India • Support: support@harvester.example</div>
+</footer>
+
+  </div>  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      const form = e.target;
+      const data = Object.fromEntries(new FormData(form).entries());
+      // This demo doesn't send data — replace with your own API endpoint.
+      alert('Thanks, ' + (data.name || 'friend') + '! We received your request. (Demo)');
+      form.reset();
+      return false;
+    }
+  </script></body>
+</html>
